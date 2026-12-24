@@ -64,23 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ubicept is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Ubicept, Inc. develops single-photon imaging and perception technology, with smart processing that makes SPAD (single-photon avalanche diode) image sensors practical for computer vision beyond the limits of conventional cameras. Founded by scientists and entrepreneurs from MIT and UW-Madison and based in Boston, Massachusetts and Madison, Wisconsin, it offers a SPAD evaluation kit and software toolkits for SPAD and CMOS cameras for automotive, manufacturing, robotics and security applications. No public developer API or API documentation is published on its site.
 
-**Areas:** Company
+**Areas:** Company · Computer Vision · Imaging · SPAD Sensors · Single-Photon Imaging · Perception · Hardware
 
 ## Ubicept on APIs.io
 
 Everything profiled for Ubicept is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ubicept/](https://apis.io/providers/ubicept/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Ubicept Customer Portal](https://apis.io/apis/ubicept/ubicept-customer-portal/) — Password-protected Ubicept Customer Portal (a super.so/Notion site) whose public sitemap lists release pages for the Ubicept Toolkit, the Frame Fusion API…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ubicept Domain Security](https://apis.io/security/ubicept/ubicept-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Ubicept Plans Pricing](https://apis.io/plans/ubicept/ubicept-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Ubicept Rate Limits](https://apis.io/rate-limits/ubicept/ubicept-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://www.ubicept.com/)
+- [Support](https://www.ubicept.com/book-demo)
+- [Blog](https://www.ubicept.com/blog)
+- [Terms of service](https://www.iubenda.com/terms-and-conditions/23889042)
+- [Privacy policy](https://www.iubenda.com/privacy-policy/23889042)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/ubicept/](https://apis.io/providers/ubicept/).
+**Kin Score 13.7** — emerging · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 20.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ubicept/](https://apis.io/providers/ubicept/).
 
 ## How this profile is made
 
